@@ -16,8 +16,7 @@ public class File(int size, string name, string content) : IFileSystem
 
     public string GetName()
     {
-        var indent = new string(' ', content.Length - 4);
-        return $"|- {name}{indent}[{size}]";
+        return $"|-[{size}] {name}";
     }
 
     public string GetContent(int depth = 0)
