@@ -1,7 +1,6 @@
 {
   "format": 1,
   "restore": {
-<<<<<<< HEAD
     "C:\\Users\\Luc\\repos\\patterns\\SingletonPattern\\SingletonPattern.csproj": {}
   },
   "projects": {
@@ -13,19 +12,6 @@
         "projectPath": "C:\\Users\\Luc\\repos\\patterns\\SingletonPattern\\SingletonPattern.csproj",
         "packagesPath": "C:\\Users\\Luc\\.nuget\\packages\\",
         "outputPath": "C:\\Users\\Luc\\repos\\patterns\\SingletonPattern\\obj\\",
-=======
-    "C:\\Users\\lvdeenen\\repos\\trainings\\patterns\\SingletonPattern\\SingletonPattern.csproj": {}
-  },
-  "projects": {
-    "C:\\Users\\lvdeenen\\repos\\trainings\\patterns\\SingletonPattern\\SingletonPattern.csproj": {
-      "version": "1.0.0",
-      "restore": {
-        "projectUniqueName": "C:\\Users\\lvdeenen\\repos\\trainings\\patterns\\SingletonPattern\\SingletonPattern.csproj",
-        "projectName": "SingletonPattern",
-        "projectPath": "C:\\Users\\lvdeenen\\repos\\trainings\\patterns\\SingletonPattern\\SingletonPattern.csproj",
-        "packagesPath": "C:\\Users\\lvdeenen\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\lvdeenen\\repos\\trainings\\patterns\\SingletonPattern\\obj\\",
->>>>>>> f7441982844b9f69581592069ae8b013b9b814bd
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Luc\\AppData\\Roaming\\NuGet\\NuGet.Config"

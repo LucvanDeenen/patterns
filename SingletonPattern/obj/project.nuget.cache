@@ -1,14 +1,18 @@
 {
   "version": 2,
-<<<<<<< HEAD
   "dgSpecHash": "Cthi3Bp/M7U=",
   "success": true,
   "projectFilePath": "C:\\Users\\Luc\\repos\\patterns\\SingletonPattern\\SingletonPattern.csproj",
-=======
-  "dgSpecHash": "naUBU0PXsEs=",
-  "success": true,
-  "projectFilePath": "C:\\Users\\lvdeenen\\repos\\trainings\\patterns\\SingletonPattern\\SingletonPattern.csproj",
->>>>>>> f7441982844b9f69581592069ae8b013b9b814bd
   "expectedPackageFiles": [],
-  "logs": []
+  "logs": [
+    {
+      "code": "Undefined",
+      "level": "Warning",
+      "message": "Problem reading the cache file C:\\Users\\Luc\\repos\\patterns\\SingletonPattern\\obj\\project.nuget.cache : '<' is an invalid start of a property name. Expected a '\"'. Path: $ | LineNumber: 2 | BytePositionInLine: 0.",
+      "projectPath": "C:\\Users\\Luc\\repos\\patterns\\SingletonPattern\\SingletonPattern.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\Luc\\repos\\patterns\\SingletonPattern\\SingletonPattern.csproj",
+      "targetGraphs": []
+    }
+  ]
 }
