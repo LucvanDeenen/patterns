@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "targets": {
     "net10.0": {}
   },
@@ -8,30 +8,29 @@
     "net10.0": []
   },
   "packageFolders": {
-    "C:\\Users\\lvdeenen\\.nuget\\packages\\": {}
+    "C:\\Users\\Luc\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\lvdeenen\\repos\\trainings\\DesignPatternsTraining\\AdapterPattern\\AdapterPattern.csproj",
+      "projectUniqueName": "C:\\Users\\Luc\\repos\\patterns\\AdapterPattern\\AdapterPattern.csproj",
       "projectName": "AdapterPattern",
-      "projectPath": "C:\\Users\\lvdeenen\\repos\\trainings\\DesignPatternsTraining\\AdapterPattern\\AdapterPattern.csproj",
-      "packagesPath": "C:\\Users\\lvdeenen\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\lvdeenen\\repos\\trainings\\DesignPatternsTraining\\AdapterPattern\\obj\\",
+      "projectPath": "C:\\Users\\Luc\\repos\\patterns\\AdapterPattern\\AdapterPattern.csproj",
+      "packagesPath": "C:\\Users\\Luc\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\Luc\\repos\\patterns\\AdapterPattern\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "C:\\Users\\lvdeenen\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        "C:\\Users\\Luc\\AppData\\Roaming\\NuGet\\NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net10.0"
       ],
       "sources": {
-        "https://api.nuget.org/v3/index.json": {},
-        "https://vzcdaas.jfrog.io/artifactory/api/nuget/v3/a-cxooandsi-l-nuget-main/index.json": {},
-        "https://vzcdaas.jfrog.io/artifactory/api/nuget/v3/public-remote-nuget-nuget/index.json": {}
+        "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {
         "net10.0": {
+          "framework": "net10.0",
           "targetAlias": "net10.0",
           "projectReferences": {}
         }
@@ -46,10 +45,11 @@
         "auditLevel": "low",
         "auditMode": "all"
       },
-      "SdkAnalysisLevel": "10.0.200"
+      "SdkAnalysisLevel": "10.0.400"
     },
     "frameworks": {
       "net10.0": {
+        "framework": "net10.0",
         "targetAlias": "net10.0",
         "imports": [
           "net461",
@@ -67,7 +67,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.204/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.404/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.CSharp": "(,4.7.32767]",
           "Microsoft.VisualBasic": "(,10.4.32767]",

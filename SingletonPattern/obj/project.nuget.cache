@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "CStRt8SHBMo=",
+  "dgSpecHash": "Cthi3Bp/M7U=",
   "success": true,
-  "projectFilePath": "C:\\Users\\lvdeenen\\repos\\trainings\\DesignPatternsTraining\\SingletonPattern\\SingletonPattern.csproj",
+  "projectFilePath": "C:\\Users\\Luc\\repos\\patterns\\SingletonPattern\\SingletonPattern.csproj",
   "expectedPackageFiles": [],
   "logs": []
 }
