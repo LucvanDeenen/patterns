@@ -13,11 +13,19 @@
   "project": {
     "version": "1.0.0",
     "restore": {
+<<<<<<< HEAD
       "projectUniqueName": "C:\\Users\\Luc\\repos\\patterns\\AbstractFactoryPattern\\AbstractFactoryPattern.csproj",
       "projectName": "AbstractFactoryPattern",
       "projectPath": "C:\\Users\\Luc\\repos\\patterns\\AbstractFactoryPattern\\AbstractFactoryPattern.csproj",
       "packagesPath": "C:\\Users\\Luc\\.nuget\\packages\\",
       "outputPath": "C:\\Users\\Luc\\repos\\patterns\\AbstractFactoryPattern\\obj\\",
+=======
+      "projectUniqueName": "C:\\Users\\lvdeenen\\repos\\trainings\\patterns\\AbstractFactoryPattern\\AbstractFactoryPattern.csproj",
+      "projectName": "AbstractFactoryPattern",
+      "projectPath": "C:\\Users\\lvdeenen\\repos\\trainings\\patterns\\AbstractFactoryPattern\\AbstractFactoryPattern.csproj",
+      "packagesPath": "C:\\Users\\lvdeenen\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\lvdeenen\\repos\\trainings\\patterns\\AbstractFactoryPattern\\obj\\",
+>>>>>>> f7441982844b9f69581592069ae8b013b9b814bd
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\Luc\\AppData\\Roaming\\NuGet\\NuGet.Config"

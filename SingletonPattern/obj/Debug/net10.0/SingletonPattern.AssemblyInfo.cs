@@ -13,7 +13,11 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SingletonPattern")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
+<<<<<<< HEAD
 [assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f9792de1051ef1bc7d1d9b3a8ce58dcdcf34c255")]
+=======
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a520c2fdca3694a539f78ac7e3e999673b7d6ade")]
+>>>>>>> f7441982844b9f69581592069ae8b013b9b814bd
 [assembly: System.Reflection.AssemblyProductAttribute("SingletonPattern")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SingletonPattern")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

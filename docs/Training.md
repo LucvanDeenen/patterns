@@ -53,10 +53,10 @@ OOP 4 pillars;
 ### Creational
 Used for instantiating objects.
 
-#### Factory
+#### [Factory](../FactoryPattern/README.md)
   - ELI5: Imagine a toy factory. Instead of making toys yourself, you ask the factory "I want a robot" and it builds it for you.
   - Use Cases: Database connections, UI element creation, document/file type handling, plugin/driver instantiation
-  - Description: Decouple the creation and instantiation of objects by relying a (static) initializer and the products that it sets up. Where we rely on the interface that are used on the products.
+  - Description: Centralizes object creation logic and returns products through a common interface, so client code can work with abstractions instead of concrete implementations.
   - Example:
     ```
     interface Animal { makeSound() }
@@ -84,8 +84,7 @@ Used for instantiating objects.
     print(animal.makeSound())  // "Woof!"
     ```
 
-
-#### Abstract Factory
+#### [Abstract Factory](../AbstractFactoryPattern/README.md)
   - ELI5: Like having different factories for different countries. A Chinese factory makes things differently than a German factory, but both make the same products.
   - Use Cases: Cross-platform UI frameworks, theme systems, database systems with different vendors, payment gateway integrations
   - Description: Similar to the factory but this interfaces the factory to give implementations based on an another initializer, initialization stage.
@@ -121,8 +120,7 @@ Used for instantiating objects.
     button = factory.createButton()
     ```
 
-
-#### Builder
+#### [Builder](../BuilderPattern/README.md)
   - ELI5: Building a sandwich step-by-step: first the bread, then cheese, then ham, then lettuce. You don't dump everything in at once.
   - Use Cases: Complex object creation (HTTP requests, SQL queries), UI component configuration, document builders, configuration objects
   - Description: Construction of code is done by a builder subclass which introduces the initializers of the properties as opposed to exposing the Getters, Setters. Director is sometimes included to determine order of operations.
@@ -161,7 +159,7 @@ Used for instantiating objects.
     print(house.describe())
     ```
 
-#### Prototype
+#### [Prototype](../PrototypePattern/README.md)
   - ELI5: You have a perfect drawing. Instead of drawing it again from scratch, you photocopy it.
   - Use Cases: Undo/redo functionality, cloning game entities, copying complex configuration objects, creating similar objects with variations
   - Description: Creates a copy (not reference) of an existing object.
@@ -196,7 +194,7 @@ Used for instantiating objects.
     print(original.radius)  // Still 5
     ```
 
-#### Singleton
+#### [Singleton](../SingletonPattern/README.md)
   - ELI5: There's only one president in a country. Everyone talks to the same president, not different presidents.
   - Use Cases: Database connections, logging systems, configuration managers, thread pools, caching systems
   - Description: Ensure a single class instance of an object that is used / returned on usage.
@@ -236,7 +234,7 @@ Used for instantiating objects.
 ### Structural
 Explains how to assemble objects and classes in larger structures. For example how they are related.
 
-#### Adapter
+#### [Adapter](../AdapterPattern/README.md)
   - ELI5: A USB adapter lets you plug an old connector into a new USB port. It translates between the two different types.
   - Use Cases: Integrating legacy systems with new code, library compatibility, hardware drivers, third-party API integration
   - Description: Allows incompatible interfaces to collaborate (wrapper).
@@ -272,7 +270,7 @@ Explains how to assemble objects and classes in larger structures. For example h
     result = processor.processPayment({card: "1234", amount: 99.99})
     ```
 
-#### Bridge
+#### [Bridge](../BridgePattern/REA`DME.md)
   - ELI5: A remote control is separate from the TV. You can have different remotes (abstraction) and different TVs (implementation) that work together.
   - Use Cases: UI abstractions across different platforms, graphics rendering systems, database abstraction layers
   - Description: Decouples an abstraction from its implementation by creating an independent hierarchy, allowing them to vary separately.
@@ -315,7 +313,7 @@ Explains how to assemble objects and classes in larger structures. For example h
     print(remote.setChannel(5))
     ```
 
-#### Composite
+#### [Composite](../CompositePattern/README.md)
   - ELI5: A folder can contain files OR other folders. You can treat a single file and a folder full of files the same way.
   - Use Cases: File systems, UI component hierarchies, organizational structures, menu systems, document structures (DOM) 
   - Description: Composes objects into tree structures to represent part-whole hierarchies, allowing clients to treat individual objects and compositions uniformly.
@@ -364,7 +362,7 @@ Explains how to assemble objects and classes in larger structures. For example h
     print("Total size: " + root.getSize())
     ```
 
-#### Decorator
+#### [Decorator](../DecoratorPatter/README.md)
   - ELI5: A plain coffee is a coffee. Add whipped cream, it's still a coffee but fancier. Add chocolate syrup too, even fancier. You keep adding stuff without changing the coffee itself.
   - Use Cases: I/O streams, GUI components enhancement, text formatting, logging wrappers, feature toggles
   - Description: Attaches additional responsibilities to an object dynamically, providing a flexible alternative to subclassing.
@@ -410,7 +408,7 @@ Explains how to assemble objects and classes in larger structures. For example h
     print(coffee.cost())  // 4.25
     ```
 
-#### Facade
+#### [Facade](../FacadePattern/README.md)
   - ELI5: A car has many complex systems inside (engine, transmission, etc.) but you just press the gas pedal. The car hides all the complexity.
   - Use Cases: API wrappers, library abstractions, subsystem simplification, framework integration, third-party service integration
   - Description: Provides a unified, simplified interface to a set of interfaces in a subsystem.
@@ -450,7 +448,7 @@ Explains how to assemble objects and classes in larger structures. For example h
     result = facade.bookRoom(["2024-01-01", "2024-01-05"], "user@email.com", 500)
     ```
 
-#### Flyweight
+#### [Flyweight](../FlyweightPattern/README.md)
   - ELI5: Instead of each character in a book having its own font object, all 'A's share one font object. Saves memory!
   - Use Cases: Text rendering systems, game object pooling, cache systems, large datasets with repeating values, texture management
   - Description: Uses sharing to support large numbers of fine-grained objects efficiently by sharing common state.
@@ -495,7 +493,7 @@ Explains how to assemble objects and classes in larger structures. For example h
     print(char1.font === char2.font)  // true - same font object
     ```
 
-#### Proxy
+#### [Proxy](../ProxyPattern/README.md)
   - ELI5: You call your assistant instead of the CEO directly. Your assistant controls who gets to talk to the CEO and what messages get through.
   - Use Cases: Lazy loading, access control, logging/auditing, caching, remote objects (RPC)
   - Description: Provides a surrogate or placeholder for another object to control access to it.
@@ -745,7 +743,7 @@ How to provide loose coupling and how the different objects communicate.
       print(iterator.next())
     }
     ```
-  
+
 #### Mediator
   - ELI5: A chatroom is a mediator. People in the chatroom don't message each other directly; they send messages to the chatroom which broadcasts them.
   - Use Cases: Chat applications, air traffic control, GUI component coordination, event aggregation, dialog boxes

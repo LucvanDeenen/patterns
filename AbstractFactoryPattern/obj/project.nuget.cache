@@ -1,8 +1,14 @@
 {
   "version": 2,
+<<<<<<< HEAD
   "dgSpecHash": "3nh4DUI84z4=",
   "success": true,
   "projectFilePath": "C:\\Users\\Luc\\repos\\patterns\\AbstractFactoryPattern\\AbstractFactoryPattern.csproj",
+=======
+  "dgSpecHash": "Y7DDvAAeGqs=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\lvdeenen\\repos\\trainings\\patterns\\AbstractFactoryPattern\\AbstractFactoryPattern.csproj",
+>>>>>>> f7441982844b9f69581592069ae8b013b9b814bd
   "expectedPackageFiles": [],
   "logs": []
 }

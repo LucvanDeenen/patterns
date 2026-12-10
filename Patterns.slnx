@@ -3,8 +3,21 @@
         <File Path=".gitignore" />
         <File Path="README.md" />
     </Folder>
-    <Project Path="AbstractFactoryPattern/AbstractFactoryPattern.csproj" />
-    <Project Path="AdapterPattern/AdapterPattern.csproj" />
-    <Project Path="SimUDuck/SimUDuck.csproj" />
-    <Project Path="SingletonPattern/SingletonPattern.csproj" />
+    <Folder Name="/DesignPatterns/" />
+    <Folder Name="/DesignPatterns/Behavioral/" />
+    <Folder Name="/DesignPatterns/Creational/">
+        <Project Path="AbstractFactoryPattern/AbstractFactoryPattern.csproj" />
+        <Project Path="BuilderPattern/BuilderPattern.csproj" />
+        <Project Path="FactoryPattern/FactoryPattern.csproj" />
+        <Project Path="PrototypePattern/PrototypePattern.csproj" />
+        <Project Path="SingletonPattern/SingletonPattern.csproj" />
+    </Folder>
+    <Folder Name="/DesignPatterns/Structural/">
+        <Project Path="AdapterPattern/AdapterPattern.csproj" />
+        <Project Path="BridgePattern/BridgePattern.csproj" />
+        <Project Path="CompositePattern/CompositePattern.csproj" />
+    </Folder>
+    <Folder Name="/Docs/">
+        <File Path="docs/Training.md" />
+    </Folder>
 </Solution>
